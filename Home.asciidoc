@@ -2,22 +2,23 @@
 
 ***
 
-* IDE:
+## IDE:
 > Eclipse with Maven project
 
 ***
 
-* Language:
+## Language:
 > Java
 
 ***
 
-* Framework:
+## Framework:
 > Spring MVC
 > MyBatis
 > Bootstrap
+
 ***
 
-* DB:
+## DB:
 > MySql
 
