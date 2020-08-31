@@ -3,7 +3,7 @@
 ***
 
 ## IDE:
-> Eclipse with Maven project
+> Eclipse with Maven project, Server Tomcat 8.5
 
 ***
 
