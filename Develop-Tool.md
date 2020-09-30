@@ -10,7 +10,7 @@ Bấm vào màu bất kì để tìm mã màu tương ứng
 Có thể chọn trang web hiển thị trên điện thoại, chọn device, chọn máy yếu mạnh. <br>
 Tương tự ở tag Network có thể chọn mạng nhanh hoặc chậm.
 ***
-Ở tag Source. Nhấn Ctrl + P để chọn file source hoặc nhảy tới row mong muốn để debug. <br>
+Ở tag Source. Nhấn Ctrl + P để chọn file source và nhấn Ctrl + G để nhảy tới row mong muốn để debug. <br>
 Có 1 cách debug nữa là đặt lệnh debugger ngay trong source code
 ***
 Bấm Ctrl+Shift+F hoặc control + option + F trong mac để search code
