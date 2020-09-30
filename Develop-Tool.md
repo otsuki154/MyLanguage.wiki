@@ -27,4 +27,6 @@ Dùng Console.table(thanh) để xem data dưới dạng table
 ***
 Chức năng autoclick<br>
 >const delButtons = $$('.oajrlxb2.tdjehn4e.gcieejh5')  
->Array.from(delButtons).forEach(btn => btn.click())
+>Array.from(delButtons).forEach(btn => btn.click())<br>
+# Link tham khảo<br>
+https://developers.google.com/web/tools/chrome-devtools?hl=ja
