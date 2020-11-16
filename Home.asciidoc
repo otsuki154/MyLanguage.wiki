@@ -1,4 +1,8 @@
 # Welcome to the MyLanguage wiki!
+## Flat change:
+>Spring Boot, Vue, MySql
+>Add common class: Constant, UrlConstant,...
+> MySql
 
 ***
 
